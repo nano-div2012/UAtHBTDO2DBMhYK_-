@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "HITUNG PINTAR KONVEKSI BY IKPAWAS",
+  "packageName": "com.web2apk.hitungpintarkonveksijtc7",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "vibrate"
+  ]
 }
